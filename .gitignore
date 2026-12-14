@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.swp
+*.kate-swp
+*~
+Demo01-Ion-Drift/iondrift-copy
+Demo02-Abyss-FM/abyss-copy

@@ -1,0 +1,424 @@
+File byte    Hex line      Address   Symbol
+00000200          17     00400200   _start
+00000221          18     00400221   main
+000002a4          22     004002a4   arg
+000002d6          23     004002d6   next_fullscreen
+000002f7          24     004002f7   next_once
+00000318          25     00400318   next_mute
+00000339          26     00400339   next_smoke
+0000035a          27     0040035a   next_audio
+0000037b          28     0040037b   next_video
+0000039c          29     0040039c   next_bench
+00000420          34     00400420   next_frame
+00000441          35     00400441   next_fast
+00000462          36     00400462   next_ducks
+00000483          37     00400483   next_kaleido
+000004ab          38     004004ab   next_help
+000004ab          38     004004ab   usage
+000004ba          38     004004ba   unsupported
+000004c4          39     004004c4   error
+000004d5          39     004004d5   return
+000004df          39     004004df   start
+00000509          41     00400509   visual
+00000528          42     00400528   spawn
+00000554          43     00400554   spawned
+0000058b          45     0040058b   single
+0000059b          45     0040059b   video
+0000059e          45     0040059e   video_frame
+000005c9          47     004005c9   bench
+000005dc          47     004005dc   bench_loop
+00000653          51     00400653   shutdown
+00000665          52     00400665   join
+00000686          53     00400686   joined
+0000068d          53     0040068d   frame_out
+0000069e          53     0040069e   output
+000006cd          55     004006cd   wake
+000006d7          55     004006d7   signal
+000006e4          56     004006e4   park
+00000700          57     00400700   worker
+00000703          57     00400703   watch
+00000728          58     00400728   stop
+0000072c          58     0040072c   work
+00000770          60     00400770   draw
+00000779          60     00400779   meter
+00000798          61     00400798   rms
+00000822          66     00400822   goertzel
+00000bdd          95     00400bdd   await
+00000bfe          96     00400bfe   compose
+00000c10          97     00400c10   jobs
+00000c11          97     00400c11   fetch
+00000c36          98     00400c36   end_jobs
+00000c3b          98     00400c3b   help
+00000ef8         120     00400ef8   cpu_error
+00000f46         123     00400f46   rate
+00000f4e         123     00400f4e   frames_ns
+00000f56         123     00400f56   result
+00000f9a         125     00400f9a   arg_fullscreen
+00000fa7         126     00400fa7   arg_once
+00000fae         126     00400fae   arg_mute
+00000fb5         126     00400fb5   arg_smoke
+00000fbd         126     00400fbd   arg_audio
+00000fc5         127     00400fc5   arg_video
+00000fcd         127     00400fcd   arg_bench
+00000fd5         127     00400fd5   arg_frame
+00000fdd         127     00400fdd   arg_fast
+00000fe4         128     00400fe4   arg_ducks
+00000fec         128     00400fec   arg_kaleido
+00000ff6         128     00400ff6   arg_help
+00001000         129     00401000   play
+000010d1         135     004010d1   pl_renderer
+00001163         140     00401163   pl_silent
+0000117d         140     0040117d   pl_start
+00001187         141     00401187   pl_poll
+00001237         146     00401237   pl_prev
+0000124b         147     0040124b   pl_step
+00001267         148     00401267   pl_restart
+0000126a         148     0040126a   pl_seek
+0000127f         148     0040127f   pl_set
+00001293         149     00401293   pl_ducks
+0000129f         149     0040129f   pl_kaleido
+000012ab         150     004012ab   pl_full
+000012e3         152     004012e3   pl_toggle
+0000131f         153     0040131f   pl_resume
+00001336         154     00401336   pl_advance
+0000136f         156     0040136f   pl_add
+0000139d         157     0040139d   pl_draw
+000013c7         159     004013c7   pl_paused
+000013d2         159     004013d2   pl_present
+0000141b         161     0040141b   pl_done
+00001423         162     00401423   pl_error
+00001438         162     00401438   pl_cleanup
+00001448         163     00401448   pl_close_texture
+0000145a         163     0040145a   pl_close_renderer
+0000146c         164     0040146c   pl_close_window
+0000147e         164     0040147e   pl_quit
+00001496         165     00401496   pl_reset_clock
+000014c0         167     004014c0   pl_callback
+000014e3         168     004014e3   pl_copy
+00001531         170     00401531   pl_copied
+00001538         170     00401538   pl_zero
+00001548         171     00401548   pl_audio_spec
+00001568         172     00401568   pl_caption
+0000157d         172     0040157d   pl_filter
+00001596         173     00401596   pl_linear
+00001598         173     00401598   pl_warning
+000015c8         175     004015c8   titles
+000015f7         176     004015f7   ty_start
+0000163d         178     0040163d   ty_letter
+00001648         179     00401648   ty_field_y
+00001659         179     00401659   ty_field_x
+0000167b         180     0040167b   ty_capsule
+0000173c         186     0040173c   ty_item
+000017fb         192     004017fb   ty_row
+00001828         194     00401828   ty_span
+00001c17         225     00401c17   ty_blank
+00001c28         226     00401c28   ty_skip
+00001c41         227     00401c41   ty_label
+00001c79         228     00401c79   ty_solid
+00001c84         229     00401c84   ty_rule
+00001ca3         230     00401ca3   ty_clipped
+00001cb5         230     00401cb5   ty_next
+00001cbd         230     00401cbd   ty_end
+00001ccb         231     00401ccb   ty_bones
+00001d5b         235     00401d5b   ty_bone_A
+00002117         265     00402117   ty_bone_B
+0000216f         268     0040216f   ty_bone_Y
+000024f3         296     004024f3   ty_bone_S
+0000254b         299     0040254b   ty_bone_F
+000025bf         302     004025bf   ty_bone_M
+00002617         305     00402617   ty_bone_I
+0000266f         308     0040266f   ty_bone_N
+000026ab         310     004026ab   ty_bone_!
+000026ab         310     004026ab   ty_sway
+000027cb         319     004027cb   ty_bob
+000028eb         328     004028eb   ty_meter
+00002a53         339     00402a53   ty_up
+00002bd5         351     00402bd5   ty_away
+00002d57         363     00402d57   ty_gold
+00002d6f         364     00402d6f   ty_berry
+00002d87         365     00402d87   ty_intro
+00002e2b         370     00402e2b   ty_outro
+00002e93         373     00402e93   ty_inks
+00002ea7         374     00402ea7   ty_radio
+0000344f         419     0040344f   ty_thanks
+00003900         457     00403900   ty_k0
+00003940         459     00403940   ty_k1
+00003944         459     00403944   ty_k2
+00003948         459     00403948   ty_k3
+0000394c         459     0040394c   ty_k4
+00003950         459     00403950   ty_k5
+00003954         459     00403954   ty_k6
+00003958         459     00403958   ty_k7
+0000395c         459     0040395c   ty_k8
+00003960         460     00403960   ty_k9
+00003964         460     00403964   ty_k10
+00003968         460     00403968   ty_k11
+0000396c         460     0040396c   ty_k12
+00003970         460     00403970   ty_k13
+00003974         460     00403974   ty_k14
+00003978         460     00403978   ty_k15
+0000397c         460     0040397c   ty_k16
+00003980         461     00403980   ty_k17
+00003984         461     00403984   ty_k18
+00003988         461     00403988   ty_k19
+0000398c         461     0040398c   ty_k20
+00003990         461     00403990   ty_k21
+00003994         461     00403994   ty_k22
+00003998         461     00403998   ty_k23
+0000399c         461     0040399c   ty_k24
+000039a0         462     004039a0   ty_k25
+000039a4         462     004039a4   ty_k26
+000039a8         462     004039a8   ty_k27
+000039ac         462     004039ac   ty_k28
+000039b0         462     004039b0   ty_k29
+000039b4         462     004039b4   ty_k30
+000039b8         462     004039b8   ty_k31
+000039bc         462     004039bc   ty_k32
+000039c0         463     004039c0   ty_k33
+000039c4         463     004039c4   normalize
+000039c8         463     004039c8   tick
+000039cc         463     004039cc   bar_end
+000039d0         463     004039d0   fade_rate
+000039d4         463     004039d4   one
+000039d8         463     004039d8   beat_rate
+000039dc         463     004039dc   freq_ts
+000039e0         464     004039e0   phase_ts
+000039e4         464     004039e4   freq_tc
+000039e8         464     004039e8   phase_tc
+000039ec         464     004039ec   freq_sway
+000039f0         464     004039f0   phase_sway
+000039f4         464     004039f4   freq_bob
+000039f8         464     004039f8   phase_bob
+000039fc         464     004039fc   freq_slow
+00003a00         465     00403a00   phase_slow
+00003a04         465     00403a04   freq_sweep
+00003a08         465     00403a08   phase_sweep
+00003a0c         465     00403a0c   freq_sn
+00003a10         465     00403a10   phase_sn
+00003a14         465     00403a14   freq_cs
+00003a18         465     00403a18   phase_cs
+00003a1c         465     00403a1c   freq_sn2
+00003a20         466     00403a20   phase_sn2
+00003a24         466     00403a24   freq_cs2
+00003a28         466     00403a28   phase_cs2
+00003a2c         466     00403a2c   freq_deep
+00003a30         466     00403a30   phase_deep
+00003a34         466     00403a34   freq_cx0
+00003a38         466     00403a38   phase_cx0
+00003a3c         466     00403a3c   freq_cy0
+00003a40         467     00403a40   phase_cy0
+00003a44         467     00403a44   freq_cz0
+00003a48         467     00403a48   phase_cz0
+00003a4c         467     00403a4c   freq_cx1
+00003a50         467     00403a50   phase_cx1
+00003a54         467     00403a54   freq_cy1
+00003a58         467     00403a58   phase_cy1
+00003a5c         467     00403a5c   freq_cz1
+00003a60         468     00403a60   phase_cz1
+00003a64         468     00403a64   freq_cx2
+00003a68         468     00403a68   phase_cx2
+00003a6c         468     00403a6c   freq_cy2
+00003a70         468     00403a70   phase_cy2
+00003a74         468     00403a74   freq_cz2
+00003a78         468     00403a78   phase_cz2
+00003a7c         468     00403a7c   freq_cx3
+00003a80         469     00403a80   phase_cx3
+00003a84         469     00403a84   freq_cy3
+00003a88         469     00403a88   phase_cy3
+00003a8c         469     00403a8c   freq_cz3
+00003a90         469     00403a90   phase_cz3
+00003a94         469     00403a94   freq_cx4
+00003a98         469     00403a98   phase_cx4
+00003a9c         469     00403a9c   freq_cy4
+00003aa0         470     00403aa0   phase_cy4
+00003aa4         470     00403aa4   freq_cz4
+00003aa8         470     00403aa8   phase_cz4
+00003ac0         471     00403ac0   coeff
+00003b00         473     00403b00   weights
+00003b40         475     00403b40   lanes
+00003b80         477     00403b80   offsets
+00003ba8         478     00403ba8   scans
+00003bb0         478     00403bb0   tile
+00003c20         482     00403c20   row0
+00003c2f         482     00403c2f   pack0
+00003c58         483     00403c58   subpixel0
+00009922        1226     00409922   avg0
+00009940        1227     00409940   resolve0
+00009a60        1236     00409a60   row1
+00009a6f        1236     00409a6f   pack1
+00009a98        1237     00409a98   subpixel1
+0000ec2b        1890     0040ec2b   avg1
+0000ec49        1891     0040ec49   resolve1
+0000ed60        1900     0040ed60   row2
+0000ed6f        1900     0040ed6f   pack2
+0000ed98        1901     0040ed98   subpixel2
+00013c88        2533     00413c88   avg2
+00013ca6        2534     00413ca6   resolve2
+00013dc0        2543     00413dc0   row3
+00013dcf        2543     00413dcf   pack3
+00013df8        2544     00413df8   subpixel3
+00013eeb        2552     00413eeb   bounce
+000153b8        2718     004153b8   letters
+000159ec        2768     004159ec   scroll
+00015cd2        2791     00415cd2   avg3
+00015cf0        2792     00415cf0   resolve3
+00015e10        2801     00415e10   row4
+00015e1f        2801     00415e1f   pack4
+00015e48        2803     00415e48   subpixel4
+0001e53e        3882     0041e53e   avg4
+0001e55c        3883     0041e55c   resolve4
+0001e670        3892     0041e670   row5
+0001e67f        3892     0041e67f   pack5
+0001e6a8        3894     0041e6a8   subpixel5
+0001e86e        3908     0041e86e   dive_loop
+0001e926        3914     0041e926   dive_end
+0001ee94        3957     0041ee94   avg5
+0001eeb2        3958     0041eeb2   resolve5
+0001efd0        3967     0041efd0   row6
+0001efdf        3967     0041efdf   pack6
+0001f008        3969     0041f008   subpixel6
+00023f0f        4601     00423f0f   avg6
+00023f2d        4602     00423f2d   resolve6
+00024050        4611     00424050   row7
+0002405f        4611     0042405f   pack7
+00024088        4613     00424088   subpixel7
+00029d52        5355     00429d52   avg7
+00029d70        5356     00429d70   resolve7
+00029e84        5365     00429e84   prism
+00029f15        5369     00429f15   floaties
+0002bb20        5594     0042bb20   synth
+0002bb5c        5595     0042bb5c   mus_source
+0002bbf6        5600     0042bbf6   mus_kick
+0002bc3f        5602     0042bc3f   mus_nextpartial
+0002bc55        5603     0042bc55   mus_partial
+0002bc87        5605     0042bc87   mus_compose
+0002bcd6        5607     0042bcd6   mus_echo
+0002bd9d        5613     0042bd9d   mus_beat
+0002bdae        5614     0042bdae   mus_duck
+0002be3a        5618     0042be3a   mus_master
+0002bebb        5622     0042bebb   mus_tail
+0002bef5        5624     0042bef5   mus_mix
+0002bf1d        5625     0042bf1d   mus_event
+0002bfec        5632     0042bfec   mus_osc
+0002c0c0        5639     0042c0c0   mus_index
+0002c100        5641     0042c100   mus_i32
+0002c140        5643     0042c140   mus_triangle
+0002c180        5645     0042c180   mus_stride
+0002c1c0        5647     0042c1c0   mus_angle
+0002c1c4        5647     0042c1c4   mus_scale
+0002c1c8        5647     0042c1c8   mus_air
+0002c1cc        5647     0042c1cc   mus_smooth
+0002c1d0        5647     0042c1d0   mus_click
+0002c1d4        5647     0042c1d4   mus_drop
+0002c1d8        5647     0042c1d8   mus_clickdec
+0002c1dc        5647     0042c1dc   mus_dropdec
+0002c1e0        5648     0042c1e0   mus_d1
+0002c1e4        5648     0042c1e4   mus_d2
+0002c1e8        5648     0042c1e8   mus_d3
+0002c1ec        5648     0042c1ec   mus_d4
+0002c1f0        5648     0042c1f0   mus_d5
+0002c1f4        5648     0042c1f4   mus_d6
+0002c1f8        5648     0042c1f8   mus_one
+0002c1fc        5648     0042c1fc   mus_four
+0002c200        5649     0042c200   mus_suck
+0002c204        5649     0042c204   mus_rise
+0002c208        5649     0042c208   mus_sixteen
+0002c20c        5649     0042c20c   mus_gain
+0002c210        5649     0042c210   mus_exp
+0002c214        5649     0042c214   mus_drive
+0002c218        5649     0042c218   mus_ceiling
+0002c21c        5649     0042c21c   mus_fade
+0002c220        5650     0042c220   mus_partials
+0002c8cc        5703     0042c8cc   mus_patch
+0002cacc        5719     0042cacc   mus_pump
+0002dacc        5847     0042dacc   mus_song
+00046000        8961     00446000   @__libc_start_main
+00046008        8961     00446008   @strcmp
+00046010        8961     00446010   @strtod
+00046018        8961     00446018   @puts
+00046020        8962     00446020   @pthread_create
+00046028        8962     00446028   @clock_gettime
+00046030        8962     00446030   @printf
+00046038        8962     00446038   @pthread_join
+00046040        8963     00446040   @SDL_Init
+00046048        8963     00446048   @SDL_SetHint
+00046050        8963     00446050   @SDL_CreateWindow
+00046058        8963     00446058   @SDL_CreateRenderer
+00046060        8964     00446060   @SDL_RenderSetLogicalSize
+00046068        8964     00446068   @SDL_CreateTexture
+00046070        8964     00446070   @SDL_ShowCursor
+00046078        8964     00446078   @SDL_InitSubSystem
+00046080        8965     00446080   @SDL_OpenAudioDevice
+00046088        8965     00446088   @SDL_GetError
+00046090        8965     00446090   @SDL_PollEvent
+00046098        8965     00446098   @SDL_PauseAudioDevice
+000460a0        8966     004460a0   @SDL_SetWindowFullscreen
+000460a8        8966     004460a8   @SDL_GetTicks
+000460b0        8966     004460b0   @SDL_UpdateTexture
+000460b8        8966     004460b8   @SDL_Delay
+000460c0        8967     004460c0   @SDL_RenderClear
+000460c8        8967     004460c8   @SDL_RenderCopy
+000460d0        8967     004460d0   @SDL_RenderPresent
+000460d8        8967     004460d8   @SDL_CloseAudioDevice
+000460e0        8968     004460e0   @SDL_DestroyTexture
+000460e8        8968     004460e8   @SDL_DestroyRenderer
+000460f0        8968     004460f0   @SDL_DestroyWindow
+000460f8        8968     004460f8   @SDL_Quit
+     bss           -     00447000   pixels
+     bss           -     007cb000   music
+     bss           -     02af5000   wave
+     bss           -     02af5040   job
+     bss           -     02af5080   done
+     bss           -     02af50c0   workers
+     bss           -     02af5100   sample
+     bss           -     02af5140   threads
+     bss           -     02af5200   timer
+     bss           -     02af5240   endnum
+     bss           -     02af5280   aa
+     bss           -     02af52c0   effects
+     bss           -     02af52c4   part
+     bss           -     02af52c8   power
+     bss           -     02af5300   levels
+     bss           -     02af5340   bars
+     bss           -     02af5380   time
+     bss           -     02af5384   beat
+     bss           -     02af5388   fade
+     bss           -     02af538c   kick
+     bss           -     02af5390   ts
+     bss           -     02af5394   tc
+     bss           -     02af5398   sway
+     bss           -     02af539c   bob
+     bss           -     02af53a0   slow
+     bss           -     02af53a4   sweep
+     bss           -     02af53a8   sn
+     bss           -     02af53ac   cs
+     bss           -     02af53b0   sn2
+     bss           -     02af53b4   cs2
+     bss           -     02af53b8   deep
+     bss           -     02af53bc   cx0
+     bss           -     02af53c0   cy0
+     bss           -     02af53c4   cz0
+     bss           -     02af53c8   cx1
+     bss           -     02af53cc   cy1
+     bss           -     02af53d0   cz1
+     bss           -     02af53d4   cx2
+     bss           -     02af53d8   cy2
+     bss           -     02af53dc   cz2
+     bss           -     02af53e0   cx3
+     bss           -     02af53e4   cy3
+     bss           -     02af53e8   cz3
+     bss           -     02af53ec   cx4
+     bss           -     02af53f0   cy4
+     bss           -     02af53f4   cz4
+     bss           -     02af5400   pl_stamp
+     bss           -     02af5408   pl_cursor
+     bss           -     02af540c   pl_once
+     bss           -     02af5410   pl_frames
+     bss           -     02af5440   pl_event
+     bss           -     02af5480   ty_field
+     bss           -     02dc5480   ty_ready
+     bss           -     02dc54c0   mus_bank
+     bss           -     02ec54c0   mus_pad_l
+     bss           -     02ee54c0   mus_l
+     bss           -     040794c0   mus_pad_r
+     bss           -     040994c0   mus_r

@@ -1,0 +1,291 @@
+File byte    Hex line      Address   Symbol
+00000200          17     00400200   _start
+00000221          18     00400221   main
+000002a4          22     004002a4   arg
+000002d6          23     004002d6   next_fullscreen
+000002f7          24     004002f7   next_once
+00000318          25     00400318   next_mute
+00000339          26     00400339   next_smoke
+0000035a          27     0040035a   next_audio
+0000037b          28     0040037b   next_video
+0000039c          29     0040039c   next_bench
+00000420          34     00400420   next_frame
+00000441          35     00400441   next_fast
+00000469          36     00400469   next_help
+00000469          36     00400469   usage
+00000478          36     00400478   unsupported
+00000482          37     00400482   error
+00000493          37     00400493   return
+0000049d          37     0040049d   start
+000004c7          39     004004c7   visual
+000004db          39     004004db   spawn
+00000507          41     00400507   spawned
+0000053e          42     0040053e   single
+0000054e          43     0040054e   video
+00000551          43     00400551   video_frame
+0000057c          44     0040057c   bench
+0000058f          45     0040058f   bench_loop
+00000606          49     00400606   shutdown
+00000618          49     00400618   join
+00000639          50     00400639   joined
+00000640          51     00400640   frame_out
+00000651          51     00400651   output
+00000680          53     00400680   wake
+0000068a          53     0040068a   signal
+00000697          53     00400697   park
+000006b0          54     004006b0   worker
+000006b3          54     004006b3   watch
+000006d8          55     004006d8   stop
+000006dc          55     004006dc   work
+00000720          58     00400720   draw
+00000729          58     00400729   meter
+00000748          59     00400748   rms
+0000097a          76     0040097a   await
+0000099b          77     0040099b   compose
+000009b0          78     004009b0   jobs
+000009b1          78     004009b1   fetch
+000009d6          79     004009d6   end_jobs
+000009db          79     004009db   help
+00000c34          98     00400c34   cpu_error
+00000c83         101     00400c83   rate
+00000c8b         101     00400c8b   frames_ns
+00000c93         101     00400c93   result
+00000cd8         103     00400cd8   arg_fullscreen
+00000ce5         104     00400ce5   arg_once
+00000cec         104     00400cec   arg_mute
+00000cf3         104     00400cf3   arg_smoke
+00000cfb         104     00400cfb   arg_audio
+00000d03         105     00400d03   arg_video
+00000d0b         105     00400d0b   arg_bench
+00000d13         105     00400d13   arg_frame
+00000d1b         105     00400d1b   arg_fast
+00000d22         106     00400d22   arg_help
+00000d30         106     00400d30   play
+00000e01         113     00400e01   pl_renderer
+00000e93         117     00400e93   pl_silent
+00000ead         118     00400ead   pl_start
+00000eb7         118     00400eb7   pl_poll
+00000f55         123     00400f55   pl_prev
+00000f69         124     00400f69   pl_step
+00000f85         125     00400f85   pl_restart
+00000f88         125     00400f88   pl_seek
+00000f9d         125     00400f9d   pl_set
+00000fb1         126     00400fb1   pl_full
+00000fe9         128     00400fe9   pl_toggle
+00001025         130     00401025   pl_resume
+0000103c         130     0040103c   pl_advance
+00001075         132     00401075   pl_add
+000010a3         134     004010a3   pl_draw
+000010cd         135     004010cd   pl_paused
+000010d8         135     004010d8   pl_present
+00001121         138     00401121   pl_done
+00001129         138     00401129   pl_error
+0000113e         138     0040113e   pl_cleanup
+0000114e         139     0040114e   pl_close_texture
+00001160         140     00401160   pl_close_renderer
+00001172         140     00401172   pl_close_window
+00001184         141     00401184   pl_quit
+0000119c         141     0040119c   pl_reset_clock
+000011c0         143     004011c0   pl_callback
+000011e3         144     004011e3   pl_copy
+00001231         146     00401231   pl_copied
+00001238         146     00401238   pl_zero
+00001248         147     00401248   pl_audio_spec
+00001268         148     00401268   pl_caption
+0000127e         148     0040127e   pl_filter
+00001297         149     00401297   pl_linear
+00001299         149     00401299   pl_warning
+000012ca         151     004012ca   titles
+000012e9         152     004012e9   ty_start
+00001372         156     00401372   ty_pass
+00001375         156     00401375   ty_trap
+000013f5         160     004013f5   ty_upright
+000013fb         160     004013fb   ty_row
+000014aa         166     004014aa   ty_pixels
+0000156b         172     0040156b   ty_advance
+00001584         173     00401584   ty_next
+000015c0         175     004015c0   ty_lanes
+00001600         177     00401600   ty_layers
+00001690         181     00401690   ty_caption
+000016c0         183     004016c0   ty_done
+000016c0         183     004016c0   ty_glass
+000018a0         198     004018a0   ty_intro
+00001c68         228     00401c68   ty_outro
+00002048         259     00402048   normalize
+0000204c         259     0040204c   tick
+00002050         259     00402050   bar_end
+00002054         259     00402054   fade_rate
+00002058         259     00402058   one
+0000205c         259     0040205c   beat_rate
+00002060         260     00402060   freq_ts
+00002064         260     00402064   phase_ts
+00002068         260     00402068   freq_tc
+0000206c         260     0040206c   phase_tc
+00002070         260     00402070   freq_sway
+00002074         260     00402074   phase_sway
+00002078         260     00402078   freq_bob
+0000207c         260     0040207c   phase_bob
+00002080         261     00402080   freq_slow
+00002084         261     00402084   phase_slow
+00002088         261     00402088   freq_sweep
+0000208c         261     0040208c   phase_sweep
+00002090         261     00402090   freq_sn
+00002094         261     00402094   phase_sn
+00002098         261     00402098   freq_cs
+0000209c         261     0040209c   phase_cs
+000020a0         262     004020a0   freq_sn2
+000020a4         262     004020a4   phase_sn2
+000020a8         262     004020a8   freq_cs2
+000020ac         262     004020ac   phase_cs2
+000020b0         262     004020b0   freq_deep
+000020b4         262     004020b4   phase_deep
+000020c0         263     004020c0   lanes
+00002100         265     00402100   offsets
+00002128         266     00402128   scans
+00002130         266     00402130   tile
+00002190         269     00402190   row0
+0000219f         269     0040219f   pack0
+000021c8         271     004021c8   subpixel0
+00005eb6         758     00405eb6   avg0
+00005ed4         759     00405ed4   resolve0
+00005ff0         768     00405ff0   row1
+00005fff         768     00405fff   pack1
+00006028         770     00406028   subpixel1
+000069fb         848     004069fb   avg1
+00006a19         849     00406a19   resolve1
+00006b30         858     00406b30   row2
+00006b3f         858     00406b3f   pack2
+00006b68         860     00406b68   subpixel2
+00006c61         868     00406c61   trace
+00006de3         880     00406de3   traced
+00007c72         996     00407c72   avg2
+00007c90         997     00407c90   resolve2
+00007db0        1006     00407db0   row3
+00007dbf        1006     00407dbf   pack3
+00007de8        1008     00407de8   subpixel3
+0000b0c2        1415     0040b0c2   avg3
+0000b0e0        1416     0040b0e0   resolve3
+0000b200        1425     0040b200   row4
+0000b20f        1425     0040b20f   pack4
+0000b238        1426     0040b238   subpixel4
+0000b41f        1441     0040b41f   march
+0000b8a5        1478     0040b8a5   marched
+0000bd1c        1513     0040bd1c   avg4
+0000bd3a        1514     0040bd3a   resolve4
+0000be50        1523     0040be50   row5
+0000be5f        1523     0040be5f   pack5
+0000be88        1525     0040be88   subpixel5
+0000ebb5        1886     0040ebb5   avg5
+0000ebd3        1887     0040ebd3   resolve5
+0000f5d0        1967     0040f5d0   synth
+0000f60c        1969     0040f60c   mus_source
+0000f69b        1973     0040f69b   mus_kick
+0000f6e4        1976     0040f6e4   mus_nextpartial
+0000f6fa        1976     0040f6fa   mus_partial
+0000f72c        1978     0040f72c   mus_compose
+0000f769        1980     0040f769   mus_echo
+0000f80c        1985     0040f80c   mus_beat
+0000f81d        1985     0040f81d   mus_duck
+0000f8a9        1990     0040f8a9   mus_master
+0000f921        1994     0040f921   mus_tail
+0000f95b        1995     0040f95b   mus_mix
+0000f983        1997     0040f983   mus_event
+0000fa20        2002     0040fa20   mus_osc
+0000fac0        2007     0040fac0   mus_index
+0000fb00        2009     0040fb00   mus_i32
+0000fb40        2011     0040fb40   mus_angle
+0000fb44        2011     0040fb44   mus_scale
+0000fb48        2011     0040fb48   mus_air
+0000fb4c        2011     0040fb4c   mus_click
+0000fb50        2011     0040fb50   mus_drop
+0000fb54        2011     0040fb54   mus_clickdec
+0000fb58        2011     0040fb58   mus_dropdec
+0000fb5c        2011     0040fb5c   mus_d1
+0000fb60        2012     0040fb60   mus_d2
+0000fb64        2012     0040fb64   mus_d3
+0000fb68        2012     0040fb68   mus_d4
+0000fb6c        2012     0040fb6c   mus_one
+0000fb70        2012     0040fb70   mus_four
+0000fb74        2012     0040fb74   mus_suck
+0000fb78        2012     0040fb78   mus_rise
+0000fb7c        2012     0040fb7c   mus_sixteen
+0000fb80        2013     0040fb80   mus_gain
+0000fb84        2013     0040fb84   mus_exp
+0000fb88        2013     0040fb88   mus_drive
+0000fb8c        2013     0040fb8c   mus_ceiling
+0000fb90        2013     0040fb90   mus_fade
+0000fb94        2013     0040fb94   mus_partials
+000100c0        2055     004100c0   mus_patch
+00010230        2066     00410230   mus_pump
+00010530        2090     00410530   mus_song
+00022000        4353     00422000   @__libc_start_main
+00022008        4353     00422008   @strcmp
+00022010        4353     00422010   @strtod
+00022018        4353     00422018   @puts
+00022020        4354     00422020   @pthread_create
+00022028        4354     00422028   @clock_gettime
+00022030        4354     00422030   @printf
+00022038        4354     00422038   @pthread_join
+00022040        4355     00422040   @SDL_Init
+00022048        4355     00422048   @SDL_SetHint
+00022050        4355     00422050   @SDL_CreateWindow
+00022058        4355     00422058   @SDL_CreateRenderer
+00022060        4356     00422060   @SDL_RenderSetLogicalSize
+00022068        4356     00422068   @SDL_CreateTexture
+00022070        4356     00422070   @SDL_ShowCursor
+00022078        4356     00422078   @SDL_InitSubSystem
+00022080        4357     00422080   @SDL_OpenAudioDevice
+00022088        4357     00422088   @SDL_GetError
+00022090        4357     00422090   @SDL_PollEvent
+00022098        4357     00422098   @SDL_PauseAudioDevice
+000220a0        4358     004220a0   @SDL_SetWindowFullscreen
+000220a8        4358     004220a8   @SDL_GetTicks
+000220b0        4358     004220b0   @SDL_UpdateTexture
+000220b8        4358     004220b8   @SDL_Delay
+000220c0        4359     004220c0   @SDL_RenderClear
+000220c8        4359     004220c8   @SDL_RenderCopy
+000220d0        4359     004220d0   @SDL_RenderPresent
+000220d8        4359     004220d8   @SDL_CloseAudioDevice
+000220e0        4360     004220e0   @SDL_DestroyTexture
+000220e8        4360     004220e8   @SDL_DestroyRenderer
+000220f0        4360     004220f0   @SDL_DestroyWindow
+000220f8        4360     004220f8   @SDL_Quit
+     bss           -     00423000   pixels
+     bss           -     007a7000   music
+     bss           -     0289e800   wave
+     bss           -     0289e840   job
+     bss           -     0289e880   done
+     bss           -     0289e8c0   workers
+     bss           -     0289e900   sample
+     bss           -     0289e940   threads
+     bss           -     0289ea00   timer
+     bss           -     0289ea40   endnum
+     bss           -     0289ea80   aa
+     bss           -     0289ea84   part
+     bss           -     0289ea88   power
+     bss           -     0289eac0   levels
+     bss           -     0289eb00   time
+     bss           -     0289eb04   beat
+     bss           -     0289eb08   fade
+     bss           -     0289eb0c   kick
+     bss           -     0289eb10   ts
+     bss           -     0289eb14   tc
+     bss           -     0289eb18   sway
+     bss           -     0289eb1c   bob
+     bss           -     0289eb20   slow
+     bss           -     0289eb24   sweep
+     bss           -     0289eb28   sn
+     bss           -     0289eb2c   cs
+     bss           -     0289eb30   sn2
+     bss           -     0289eb34   cs2
+     bss           -     0289eb38   deep
+     bss           -     0289eb40   pl_stamp
+     bss           -     0289eb48   pl_cursor
+     bss           -     0289eb4c   pl_once
+     bss           -     0289eb50   pl_frames
+     bss           -     0289eb80   pl_event
+     bss           -     0289ebc0   mus_bank
+     bss           -     0295ebc0   mus_pad_l
+     bss           -     0297ebc0   mus_l
+     bss           -     039f97c0   mus_pad_r
+     bss           -     03a197c0   mus_r
