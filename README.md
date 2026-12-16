@@ -29,6 +29,22 @@ Omit `--once` to loop or `--fullscreen` to open a resizable window. **Space** pa
 
 The renderer divides each frame among up to 24 threads and takes four samples per pixel. Use `--fast` for one sample, `--mute` for silent playback or `--bench` to measure rendering speed without a display.
 
+## Compact editions
+
+The `_min` executables play the same shows with the same controls. Each runs on its own with glibc and SDL2. A small native decoder expands the show in memory once at startup.
+
+| Demo | Original | Compact | Saved | Compact hex |
+| --- | ---: | ---: | ---: | --- |
+| ION DRIFT | 140,480 bytes | [15,583 bytes](Demo01-Ion-Drift/iondrift_min) | 88.9% | [iondrift_min.hex](Demo01-Ion-Drift/iondrift_min.hex) |
+| ABYSS FM | 287,936 bytes | [29,077 bytes](Demo02-Abyss-FM/abyss_min) | 89.9% | [abyss_min.hex](Demo02-Abyss-FM/abyss_min.hex) |
+
+```bash
+./Demo01-Ion-Drift/iondrift_min --fullscreen --once
+./Demo02-Abyss-FM/abyss_min --fullscreen --once
+```
+
+The [compact build guide](mini/README.md) explains the encoding. Run `python3 verify_min.py` to compare the two editions headlessly.
+
 ## Explore the machine code
 
 Each demo includes the executable, an exact hex copy, an address map and the Python files that pack the instructions and ELF headers. The packer uses the Python 3 standard library and invokes no assembler, compiler or external linker. Playback needs neither Python nor the preview files.
