@@ -1,6 +1,18 @@
 # Astra Native AMD64 Demos
 
-Two audiovisual demos built from hand-encoded x86-64 instructions for Linux. Each executable draws its own 1280 × 720 scenes on the CPU and synthesizes a 48 kHz stereo score. Both were built and tested on an AMD Ryzen 9 7900X3D running openSUSE Tumbleweed.
+Three audiovisual demos built from hand-encoded x86-64 instructions for Linux. Each executable draws its own 1280 × 720 scenes on the CPU and synthesizes a 48 kHz stereo score. All three were built and tested on an AMD Ryzen 9 7900X3D running openSUSE Tumbleweed.
+
+## [03 · POCKET NOVA](Demo03-Pocket-Nova/README.md)
+
+**4,076 bytes · 64 seconds · 120 BPM** — Dive through a knot of neon filaments as a star goes supernova. The complete Linux executable fits in 4 KiB with 20 bytes left over.
+
+[![Six views of the filaments, star field and prism effect](Demo03-Pocket-Nova/preview/scenes.png)](Demo03-Pocket-Nova/preview/nova.mp4)
+
+[60 fps recording](Demo03-Pocket-Nova/preview/nova.mp4) · [Executable](Demo03-Pocket-Nova/nova) · [Hex](Demo03-Pocket-Nova/nova.hex) · [Renderer](Demo03-Pocket-Nova/nova.py) · [Synth](Demo03-Pocket-Nova/score.py)
+
+Run `./Demo03-Pocket-Nova/nova f` for fullscreen or omit `f` for a window. **Space** flips the prism effect and **Esc** exits. The show contains bright pulses and fast motion. Playback uses AVX-512F, glibc, SDL2, Brotli and GNU OpenMP. See the [4 KiB build notes](Demo03-Pocket-Nova/README.md#inside-the-4-kib-limit) for the byte budget and requirements.
+
+## The first two shows
 
 | [01 · ION DRIFT](Demo01-Ion-Drift/README.md) | [02 · ABYSS FM](Demo02-Abyss-FM/README.md) |
 | --- | --- |
@@ -9,7 +21,7 @@ Two audiovisual demos built from hand-encoded x86-64 instructions for Linux. Eac
 | Chase a striped sunset through a neon tunnel, past a chrome trefoil and a ringed planet, then head home on a moonlit highway. | Tune in to DJ Ocho’s underwater jungle set. A lanternfish sings, six pearls reflect each other and a double-precision zoom dives into Seahorse Valley. |
 | [60 fps recording](Demo01-Ion-Drift/preview/iondrift.mp4) · [Executable](Demo01-Ion-Drift/iondrift) · [Source](Demo01-Ion-Drift/src/) | [60 fps recording](Demo02-Abyss-FM/preview/abyss.mp4) · [Executable](Demo02-Abyss-FM/abyss) · [Source](Demo02-Abyss-FM/src/) |
 
-## Play live
+## Play ION DRIFT and ABYSS FM live
 
 From the repository root, run either command for one fullscreen performance.
 
@@ -29,7 +41,7 @@ Omit `--once` to loop or `--fullscreen` to open a resizable window. **Space** pa
 
 The renderer divides each frame among up to 24 threads and takes four samples per pixel. Use `--fast` for one sample, `--mute` for silent playback or `--bench` to measure rendering speed without a display.
 
-## Compact editions
+## Compact editions of the first two shows
 
 The `_min` executables play the same shows with the same controls. Each runs on its own with glibc and SDL2. A small native decoder expands the show in memory once at startup.
 
@@ -47,18 +59,20 @@ The [compact build guide](mini/README.md) explains the encoding. Run `python3 ve
 
 ## Explore the machine code
 
-Each demo includes the executable, an exact hex copy, an address map and the Python files that pack the instructions and ELF headers. The packer uses the Python 3 standard library and invokes no assembler, compiler or external linker. Playback needs neither Python nor the preview files.
+All three demos include an executable, an exact hex copy and the Python files that pack the instructions and ELF headers. The first two also include address maps. The builds invoke no assembler, compiler or external linker. Playback needs neither Python nor the preview files.
 
 | Demo | Executable size | Bytes and symbols | A place to start reading |
 | --- | ---: | --- | --- |
 | ION DRIFT | 140,480 bytes | [Hex](Demo01-Ion-Drift/iondrift.hex) · [Map](Demo01-Ion-Drift/iondrift.map) | [Ray marching the trefoil](Demo01-Ion-Drift/src/scenes.py) |
 | ABYSS FM | 287,936 bytes | [Hex](Demo02-Abyss-FM/abyss.hex) · [Map](Demo02-Abyss-FM/abyss.map) | [Measuring 16 frequency bands](Demo02-Abyss-FM/src/raster.py) |
+| POCKET NOVA | 4,076 bytes | [Hex](Demo03-Pocket-Nova/nova.hex) · [ELF builder](Demo03-Pocket-Nova/build.py) | [Tracing the filaments](Demo03-Pocket-Nova/nova.py) |
 
-To check both releases without opening a window, run these commands from the repository root.
+To check all three releases without opening a window, run these commands from the repository root.
 
 ```bash
 python3 Demo01-Ion-Drift/verify.py
 python3 Demo02-Abyss-FM/verify.py
+python3 Demo03-Pocket-Nova/verify.py
 ```
 
-Each check compares a fresh build with the shipped executable and hex copy, tests video frames and synthesized audio, then runs the player with SDL dummy devices. To experiment, edit a demo’s `src/` files and run `python3 build.py` from that demo’s directory. The individual guides explain how to capture frames, export the music and record the full show.
+Each check compares a fresh build with the shipped executable and hex copy, tests video frames and synthesized audio, then runs the player with SDL dummy devices. To experiment, edit the Python byte recipes and run `python3 build.py` from that demo’s directory. POCKET NOVA also needs the system Brotli encoder for rebuilding. The individual guides explain how to capture frames, export the music and record the full show.
