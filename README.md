@@ -1,6 +1,16 @@
 # Astra Native AMD64 Demos
 
-Three audiovisual demos built from hand-encoded x86-64 instructions for Linux. Each executable draws its own 1280 × 720 scenes on the CPU and synthesizes a 48 kHz stereo score. All three were built and tested on an AMD Ryzen 9 7900X3D running openSUSE Tumbleweed.
+Four audiovisual demos built from hand-encoded x86-64 instructions for Linux. Each executable draws its own 1280 × 720 scenes on the CPU and synthesizes a 48 kHz stereo score. The target machine is an AMD Ryzen 9 7900X3D running openSUSE Tumbleweed.
+
+## [04 · CPU HEATER](Demo04-CPU-Heater/README.md)
+
+**60-second loop · 128 BPM · optional CPU stress test** — Fly through a ring of molten rock, meet a fire-breathing eye and watch the furnace turn blue to an industrial metal score.
+
+[![Eclipse over lava, rotating plasma, fire tunnel, dragon eye, blue flame and a horned mask](Demo04-CPU-Heater/preview/scenes.png)](Demo04-CPU-Heater/preview/heater.mp4)
+
+[60 fps recording](Demo04-CPU-Heater/preview/heater.mp4) · [Executable](Demo04-CPU-Heater/heater) · [Cooling test guide](Demo04-CPU-Heater/README.md#test-the-cooler) · [Workloads](Demo04-CPU-Heater/src/kernels.py) · [Synth](Demo04-CPU-Heater/src/score.py)
+
+Run `./Demo04-CPU-Heater/heater --fullscreen` for the looping show. **T** holds the magma tunnel and **Esc** exits. Read the cooling test guide before using **BURN**. It defaults to Forge with a 90 °C Tctl cutoff, above the [Ryzen 9 7900X3D’s 89 °C Tjmax](https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-9-7900x3d.html). Click **DEMO** or **BURN** or press **B** to switch modes. **K** selects one of four workloads in Demo. A UI Burn lasts up to three minutes, then returns to Demo. Stress mode requires a readable Linux k10temp sensor. The show uses AVX-512, glibc, SDL2 and GNU OpenMP and contains bright pulses and fast motion.
 
 ## [03 · POCKET NOVA](Demo03-Pocket-Nova/README.md)
 
@@ -59,20 +69,22 @@ The [compact build guide](mini/README.md) explains the encoding. Run `python3 ve
 
 ## Explore the machine code
 
-All three demos include an executable, an exact hex copy and the Python files that pack the instructions and ELF headers. The first two also include address maps. The builds invoke no assembler, compiler or external linker. Playback needs neither Python nor the preview files.
+All four demos include an executable, an exact hex copy and the Python files that pack the instructions and ELF headers. Demos 01, 02 and 04 also include address maps. The builds invoke no assembler, compiler or external linker. Playback needs neither Python nor the preview files.
 
 | Demo | Executable size | Bytes and symbols | A place to start reading |
 | --- | ---: | --- | --- |
 | ION DRIFT | 140,480 bytes | [Hex](Demo01-Ion-Drift/iondrift.hex) · [Map](Demo01-Ion-Drift/iondrift.map) | [Ray marching the trefoil](Demo01-Ion-Drift/src/scenes.py) |
 | ABYSS FM | 287,936 bytes | [Hex](Demo02-Abyss-FM/abyss.hex) · [Map](Demo02-Abyss-FM/abyss.map) | [Measuring 16 frequency bands](Demo02-Abyss-FM/src/raster.py) |
 | POCKET NOVA | 4,076 bytes | [Hex](Demo03-Pocket-Nova/nova.hex) · [ELF builder](Demo03-Pocket-Nova/build.py) | [Tracing the filaments](Demo03-Pocket-Nova/nova.py) |
+| CPU HEATER | 206,048 bytes | [Hex](Demo04-CPU-Heater/heater.hex) · [Map](Demo04-CPU-Heater/heater.map) | [Shaping the flames](Demo04-CPU-Heater/src/fire.py) |
 
-To check all three releases without opening a window, run these commands from the repository root.
+To check all four releases without opening a window, run these commands from the repository root.
 
 ```bash
 python3 Demo01-Ion-Drift/verify.py
 python3 Demo02-Abyss-FM/verify.py
 python3 Demo03-Pocket-Nova/verify.py
+python3 Demo04-CPU-Heater/verify.py
 ```
 
 Each check compares a fresh build with the shipped executable and hex copy, tests video frames and synthesized audio, then runs the player with SDL dummy devices. To experiment, edit the Python byte recipes and run `python3 build.py` from that demo’s directory. POCKET NOVA also needs the system Brotli encoder for rebuilding. The individual guides explain how to capture frames, export the music and record the full show.

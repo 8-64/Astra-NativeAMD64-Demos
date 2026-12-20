@@ -1,0 +1,534 @@
+File byte    Hex line      Address   Symbol
+00000200          17     00400200   _start
+00000221          18     00400221   main
+00000251          19     00400251   args
+00000282          21     00400282   next_help
+000002a7          22     004002a7   next_stress
+000002cc          23     004002cc   next_fullscreen
+000002f1          24     004002f1   next_no-hud
+00000316          25     00400316   next_mute
+0000033b          26     0040033b   next_headless
+00000360          28     00400360   next_smoke
+00000385          29     00400385   next_tunnel
+000003b7          30     004003b7   next_audio
+000003e9          32     004003e9   next_video
+0000047e          36     0040047e   next_frame
+000004b0          38     004004b0   next_self-test
+0000050a          41     0040050a   next_threads
+0000056e          44     0040056e   next_seconds
+000005c8          47     004005c8   next_limit
+0000061a          49     0040061a   not_fma512
+0000063b          50     0040063b   not_fma256
+0000065c          51     0040065c   not_mixed
+0000067d          52     0040067d   not_forge
+00000687          53     00400687   next_kernel
+00000687          53     00400687   usage
+000006a7          54     004006a7   help
+000006b7          54     004006b7   natural
+000006b9          54     004006b9   digit
+000006d9          55     004006d9   invalid_number
+000006db          55     004006db   digits_done
+000006dc          55     004006dc   parsed
+00000701          57     00400701   passive
+00000731          58     00400731   cpu
+000007f4          64     004007f4   check_fail
+00000803          65     00400803   audio
+00000821          66     00400821   still_frame
+0000082c          66     0040082c   video
+0000082e          66     0040082e   export
+0000087d          68     0040087d   write_all
+00000897          69     00400897   more
+000008a1          70     004008a1   live
+000008b4          70     004008b4   configure
+000008d1          71     004008d1   affinity_check
+000008ef          72     004008ef   pop
+0000092f          74     0040092f   prepare
+0000096b          76     0040096b   ready
+0000098e          77     0040098e   begin
+000009b8          78     004009b8   write_header
+000009de          79     004009de   start_threads
+000009f0          80     004009f0   loop
+00000a2e          82     00400a2e   display
+00000a47          83     00400a47   display_frame
+00000a70          84     00400a70   complete
+00000a75          84     00400a75   request_stop
+00000a7c          84     00400a7c   finish
+00000aaf          86     00400aaf   ended
+00000af5          88     00400af5   affinity_failed
+00000b11          89     00400b11   preflight_error
+00000b3f          90     00400b3f   switch_mode
+00000b57          91     00400b57   flip
+00000be1          96     00400be1   close
+00000bf0          96     00400bf0   summary
+00000c03          97     00400c03   report
+00000c3d          98     00400c3d   live_mode
+00000c59          99     00400c59   print_mode
+00000ca4         102     00400ca4   result
+00000ca8         102     00400ca8   unsupported
+00000cba         102     00400cba   ok
+00000cbc         102     00400cbc   return
+00000cc6         103     00400cc6   rate
+00000cce         103     00400cce   help_text
+00001202         145     00401202   needs
+00001246         147     00401246   verified
+0000127e         148     0040127e   warn_limit
+00001302         153     00401302   columns
+0000132d         154     0040132d   mean
+00001350         155     00401350   in_show
+00001355         155     00401355   in_test
+0000135f         155     0040135f   status
+000013a1         158     004013a1   hot_status
+000013ea         160     004013ea   arg_help
+000013f1         160     004013f1   arg_stress
+000013fa         160     004013fa   arg_fullscreen
+00001407         161     00401407   arg_no-hud
+00001410         161     00401410   arg_mute
+00001417         161     00401417   arg_headless
+00001422         162     00401422   arg_smoke
+0000142a         162     0040142a   arg_tunnel
+00001433         162     00401433   arg_audio
+0000143b         162     0040143b   arg_video
+00001443         163     00401443   arg_frame
+0000144b         163     0040144b   arg_self-test
+00001457         163     00401457   arg_threads
+00001461         164     00401461   arg_seconds
+0000146b         164     0040146b   arg_limit
+00001473         164     00401473   arg_kernel
+0000147c         164     0040147c   open_player
+0000156a         172     0040156a   silent
+00001586         173     00401586   loaded
+0000158a         173     0040158a   open_fail
+000015ac         174     004015ac   enqueue
+000015c5         175     004015c5   cursor
+000015d7         175     004015d7   present
+000015d8         175     004015d8   poll
+00001664         180     00401664   key_f
+00001690         181     00401690   choose
+000016ac         182     004016ac   profile_valid
+000016c1         183     004016c1   tunnel
+000016cd         183     004016cd   mouse_down
+00001724         186     00401724   toggle
+00001747         187     00401747   advance
+000017a8         190     004017a8   paint
+00001837         194     00401837   presented
+0000183b         194     0040183b   quit
+00001842         195     00401842   paint_fail
+00001849         195     00401849   picture
+0000185d         195     0040185d   pictured
+0000185f         195     0040185f   spec
+0000187f         196     0040187f   caption
+000018b8         198     004018b8   no_audio
+000018e1         200     004018e1   sdl_error
+000018f0         200     004018f0   temperature
+00001907         201     00401907   hw_probe
+000019ae         206     004019ae   hw_first
+000019c5         207     004019c5   hw_value
+000019ff         208     004019ff   hw_digit
+00001a1b         209     00401a1b   hw_bad
+00001a1d         209     00401a1d   hw_return
+00001a29         210     00401a29   hw_skip
+00001a36         210     00401a36   hw_next
+00001a50         211     00401a50   hw_read
+00001a84         213     00401a84   hw_close
+00001a93         213     00401a93   hw_failed
+00001a96         213     00401a96   hw_path
+00001aaf         214     00401aaf   hw_name
+00001ab4         214     00401ab4   hw_input
+00001ac0         215     00401ac0   now
+00001ae2         216     00401ae2   clock_ok
+00001b01         217     00401b01   stop
+00001b1b         217     00401b1b   already_stopped
+00001b1c         217     00401b1c   sample_temp
+00001b3b         218     00401b3b   cutoff
+00001b53         219     00401b53   no_reading
+00001b66         220     00401b66   valid_temp
+00001b70         220     00401b70   watchdog
+00001b71         220     00401b71   poll_guard
+00001bbe         222     00401bbe   guard_done
+00001c00         225     00401c00   burner
+00001c1e         225     00401c1e   batch
+00001c67         228     00401c67   math_error
+00001c6c         228     00401c6c   thread_stop
+00001c71         228     00401c71   thread_done
+00001c79         228     00401c79   launch
+00001cd1         231     00401cd1   spawn
+00001d0f         233     00401d0f   start_fail
+00001d19         233     00401d19   started
+00001d1b         233     00401d1b   join_all
+00001d1e         233     00401d1e   join_worker
+00001d3a         234     00401d3a   join_guard
+00001d52         235     00401d52   joined
+00001d54         235     00401d54   count_ops
+00001d58         235     00401d58   add_count
+00001d6b         236     00401d6b   statistics
+00001d91         237     00401d91   update_rate
+00001dd7         239     00401dd7   print_csv
+00001e0e         241     00401e0e   stats_return
+00001e10         241     00401e10   csv
+00001e20         242     00401e20   reasons
+00001e48         243     00401e48   why0
+00001e4d         243     00401e4d   why1
+00001e5c         243     00401e5c   why2
+00001e6c         244     00401e6c   why3
+00001e7f         244     00401e7f   why4
+00001e9b         245     00401e9b   why5
+00001eb4         246     00401eb4   why6
+00001eca         247     00401eca   why7
+00001ede         247     00401ede   why8
+00001eec         248     00401eec   why9
+00001f00         249     00401f00   fma512
+00001fcd         255     00401fcd   fma512_loop
+00002280         277     00402280   fma256
+00002315         281     00402315   fma256_loop
+000024c0         295     004024c0   mixed
+000025a5         302     004025a5   mixed_loop
+00002940         331     00402940   forge
+00002a35         338     00402a35   forge_loop
+00002ec0         375     00402ec0   seed0
+00002f00         377     00402f00   seed1
+00002f40         379     00402f40   seed2
+00002f80         381     00402f80   seed3
+00002fc0         383     00402fc0   ref0
+00003000         385     00403000   ref1
+00003040         387     00403040   ref2
+00003080         389     00403080   ref3
+000030c0         391     004030c0   coef0
+00003100         393     00403100   coef1
+00003140         395     00403140   coef2
+00003180         397     00403180   coef3
+000031c0         399     004031c0   coef4
+00003200         401     00403200   coef5
+00003240         403     00403240   coef6
+00003280         405     00403280   coef7
+000032c0         407     004032c0   coef8
+00003300         409     00403300   coef9
+00003340         411     00403340   coef10
+00003380         413     00403380   coef11
+000033c0         415     004033c0   coef12
+00003400         417     00403400   coef13
+00003440         419     00403440   coef14
+00003480         421     00403480   coef15
+000034c0         423     004034c0   coef16
+00003500         425     00403500   coef17
+00003540         427     00403540   coef18
+00003580         429     00403580   coef19
+000035c0         431     004035c0   coef20
+00003600         433     00403600   coef21
+00003640         435     00403640   coef22
+00003680         437     00403680   coef23
+000036c0         439     004036c0   coef24
+00003700         441     00403700   coef25
+00003740         443     00403740   coef26
+00003780         445     00403780   coef27
+000037c0         447     004037c0   coef28
+00003800         449     00403800   coef29
+00003840         451     00403840   coef30
+00003880         453     00403880   coef31
+000038c0         455     004038c0   coef32
+00003900         457     00403900   coef33
+00003940         459     00403940   coef34
+00003980         461     00403980   coef35
+000039c0         463     004039c0   coef36
+00003a00         465     00403a00   coef37
+00003a40         467     00403a40   coef38
+00003a80         469     00403a80   coef39
+00003ac0         471     00403ac0   coef40
+00003b00         473     00403b00   coef41
+00003b40         475     00403b40   coef42
+00003b80         477     00403b80   coef43
+00003bc0         479     00403bc0   coef44
+00003c00         481     00403c00   coef45
+00003c40         483     00403c40   coef46
+00003c80         485     00403c80   coef47
+00003cc0         487     00403cc0   coef48
+00003d00         489     00403d00   coef49
+00003d40         491     00403d40   coef50
+00003d80         493     00403d80   coef51
+00003dc0         495     00403dc0   coef52
+00003e00         497     00403e00   coef53
+00003e40         499     00403e40   coef54
+00003e80         501     00403e80   coef55
+00003ec0         503     00403ec0   coef56
+00003f00         505     00403f00   coef57
+00003f40         507     00403f40   coef58
+00003f80         509     00403f80   coef59
+00003fc0         511     00403fc0   coef60
+00004000         513     00404000   coef61
+00004040         515     00404040   coef62
+00004080         517     00404080   coef63
+000040c0         519     004040c0   coef64
+00004100         521     00404100   coef65
+00004140         523     00404140   coef66
+00004180         525     00404180   coef67
+000041c0         527     004041c0   profiles
+000041d0         527     004041d0   work_units
+000041e0         528     004041e0   mode_names
+000041f0         528     004041f0   name_fma512
+000041f7         528     004041f7   name_fma256
+000041fe         528     004041fe   name_mixed
+00004204         529     00404204   name_forge
+00004210         529     00404210   synth
+0000424c         531     0040424c   mus_source
+000042e6         536     004042e6   mus_kick
+0000432f         538     0040432f   mus_nextpartial
+00004345         539     00404345   mus_partial
+00004377         540     00404377   mus_compose
+000043ab         542     004043ab   mus_clip
+0000443d         546     0040443d   mus_echo
+00004504         553     00404504   mus_beat
+00004515         553     00404515   mus_duck
+000045a1         558     004045a1   mus_tone
+0000460a         561     0040460a   mus_master
+00004678         564     00404678   mus_tail
+00004696         565     00404696   mus_mix
+000046be         566     004046be   mus_event
+0000478d         573     0040478d   mus_osc
+00004840         579     00404840   mus_index
+00004880         581     00404880   mus_i32
+000048c0         583     004048c0   mus_triangle
+00004900         585     00404900   mus_stride
+00004940         587     00404940   mus_angle
+00004944         587     00404944   mus_scale
+00004948         587     00404948   mus_air
+0000494c         587     0040494c   mus_smooth
+00004950         587     00404950   mus_click
+00004954         587     00404954   mus_drop
+00004958         587     00404958   mus_clickdec
+0000495c         587     0040495c   mus_dropdec
+00004960         588     00404960   mus_d1
+00004964         588     00404964   mus_d2
+00004968         588     00404968   mus_d3
+0000496c         588     0040496c   mus_d4
+00004970         588     00404970   mus_d5
+00004974         588     00404974   mus_d6
+00004978         588     00404978   mus_one
+0000497c         588     0040497c   mus_four
+00004980         589     00404980   mus_suck
+00004984         589     00404984   mus_rise
+00004988         589     00404988   mus_sixteen
+0000498c         589     0040498c   mus_gain
+00004990         589     00404990   mus_exp
+00004994         589     00404994   mus_dc
+00004998         589     00404998   mus_roll
+0000499c         589     0040499c   mus_preamp
+000049a0         590     004049a0   mus_cabinet
+000049a4         590     004049a4   mus_drive
+000049a8         590     004049a8   mus_ceiling
+000049ac         590     004049ac   mus_partials
+00005448         675     00405448   mus_patch
+00005608         689     00405608   mus_pump
+00005808         705     00405808   mus_song
+00019940        3275     00419940   hud
+00019952        3275     00419952   hud_band
+00019977        3276     00419977   hud_row
+000199b5        3278     004199b5   hud_base
+00019a4b        3283     00419a4b   hud_empty_temp
+00019a64        3284     00419a64   hud_end_temp
+00019abe        3286     00419abe   hud_empty_peak
+00019ad7        3287     00419ad7   hud_end_peak
+00019c39        3298     00419c39   hud_kernel_283_0
+00019c5e        3299     00419c5e   hud_kernel_283_1
+00019c83        3301     00419c83   hud_kernel_283_2
+00019ca8        3302     00419ca8   hud_kernel_283_3
+00019ca8        3302     00419ca8   hud_kernel_done_283
+00019d53        3307     00419d53   hud_demo
+00019e67        3316     00419e67   hud_choose
+00019ece        3319     00419ece   hud_kernel_414_0
+00019ef3        3320     00419ef3   hud_kernel_414_1
+00019f18        3321     00419f18   hud_kernel_414_2
+00019f3d        3322     00419f3d   hud_kernel_414_3
+00019f3d        3322     00419f3d   hud_kernel_done_414
+00019f3d        3322     00419f3d   hud_footer
+0001a01d        3329     0041a01d   hud_unlock
+0001a04f        3331     0041a04f   hud_shortcuts
+0001a134        3338     0041a134   hud_return
+0001a13d        3338     0041a13d   hud_spans
+0001a14f        3339     0041a14f   hud_fill
+0001a164        3340     0041a164   hud_spans_done
+0001a165        3340     0041a165   hud_text
+0001a16e        3340     0041a16e   hud_char
+0001a189        3341     0041a189   hud_scan
+0001a193        3341     0041a193   hud_repeat
+0001a1a2        3342     0041a1a2   hud_cell
+0001a1ad        3342     0041a1ad   hud_space
+0001a1b0        3342     0041a1b0   hud_next_cell
+0001a1d0        3343     0041a1d0   hud_text_end
+0001a1d1        3343     0041a1d1   hud_fades
+0001b095        3461     0041b095   hud_art
+0001bd1d        3561     0041bd1d   hud_demo_key
+0001bd45        3563     0041bd45   hud_burn_key
+0001bd6d        3564     0041bd6d   hud_k_key
+0001bd89        3565     0041bd89   hud_lock
+0001bec5        3575     0041bec5   hud_font
+0001c2c5        3607     0041c2c5   hud_string_0
+0001c2ce        3607     0041c2ce   hud_string_1
+0001c2d3        3607     0041c2d3   hud_string_2
+0001c2db        3607     0041c2db   hud_string_3
+0001c2de        3607     0041c2de   hud_string_4
+0001c2e3        3608     0041c2e3   hud_string_5
+0001c2e8        3608     0041c2e8   hud_string_6
+0001c2ee        3608     0041c2ee   hud_string_7
+0001c2f3        3608     0041c2f3   hud_string_8
+0001c2fb        3608     0041c2fb   hud_string_9
+0001c2fe        3608     0041c2fe   hud_string_10
+0001c306        3609     0041c306   hud_string_11
+0001c30d        3609     0041c30d   hud_string_12
+0001c314        3609     0041c314   hud_string_13
+0001c31a        3609     0041c31a   hud_string_14
+0001c320        3610     0041c320   hud_string_15
+0001c322        3610     0041c322   hud_string_16
+0001c32c        3610     0041c32c   hud_string_17
+0001c331        3610     0041c331   hud_string_18
+0001c335        3610     0041c335   hud_string_19
+0001c339        3610     0041c339   hud_string_20
+0001c33f        3610     0041c33f   hud_string_21
+0001c345        3611     0041c345   hud_string_22
+0001c34b        3611     0041c34b   hud_string_23
+0001c350        3611     0041c350   hud_string_24
+0001c366        3612     0041c366   hud_string_25
+0001c368        3612     0041c368   hud_string_26
+0001c36f        3612     0041c36f   hud_string_27
+0001c375        3612     0041c375   hud_string_28
+0001c377        3612     0041c377   hud_string_29
+0001c379        3612     0041c379   hud_string_30
+0001c380        3613     0041c380   hud_string_31
+0001c382        3613     0041c382   hud_string_32
+0001c38d        3613     0041c38d   hud_string_33
+0001c38f        3613     0041c38f   hud_string_34
+0001c393        3613     0041c393   hud_string_35
+0001c397        3613     0041c397   hud_string_36
+0001c3a0        3614     0041c3a0   draw
+0001c3c3        3615     0041c3c3   shot_ready
+0001ccbe        3686     0041ccbe   render_team
+0001ccc8        3687     0041ccc8   fire_worker
+0001ccc8        3687     0041ccc8   fetch
+0001cd04        3689     0041cd04   row_loop
+0001cd09        3689     0041cd09   packet
+0001cd80        3693     0041cd80   caldera
+00022640        4403     00422640   torus
+00024f80        4733     00424f80   inferno
+00026500        4905     00426500   wyrm
+00028200        5137     00428200   imp
+0002a800        5441     0042a800   daybreak
+00030121        6154     00430121   composite
+00030183        6157     00430183   warm
+000306fd        6200     004306fd   fire_done
+00030701        6201     00430701   shots
+00030740        6203     00430740   offsets
+00032000        6401     00432000   @__libc_start_main
+00032008        6401     00432008   @strcmp
+00032010        6401     00432010   @strtod
+00032018        6401     00432018   @puts
+00032020        6402     00432020   @sched_getaffinity
+00032028        6402     00432028   @SDL_PauseAudioDevice
+00032030        6402     00432030   @dprintf
+00032038        6402     00432038   @fflush
+00032040        6403     00432040   @usleep
+00032048        6403     00432048   @SDL_Quit
+00032050        6403     00432050   @SDL_Init
+00032058        6403     00432058   @SDL_CreateWindowAndRenderer
+00032060        6404     00432060   @SDL_SetWindowTitle
+00032068        6404     00432068   @SDL_RenderSetLogicalSize
+00032070        6404     00432070   @SDL_CreateTexture
+00032078        6404     00432078   @SDL_InitSubSystem
+00032080        6405     00432080   @SDL_OpenAudioDevice
+00032088        6405     00432088   @SDL_GetError
+00032090        6405     00432090   @SDL_QueueAudio
+00032098        6405     00432098   @SDL_ShowCursor
+000320a0        6406     004320a0   @SDL_PollEvent
+000320a8        6406     004320a8   @SDL_SetWindowFullscreen
+000320b0        6406     004320b0   @SDL_GetQueuedAudioSize
+000320b8        6406     004320b8   @SDL_UpdateTexture
+000320c0        6407     004320c0   @SDL_RenderClear
+000320c8        6407     004320c8   @SDL_RenderCopy
+000320d0        6407     004320d0   @SDL_RenderPresent
+000320d8        6407     004320d8   @SDL_Delay
+000320e0        6408     004320e0   @snprintf
+000320e8        6408     004320e8   @clock_gettime
+000320f0        6408     004320f0   @pthread_create
+000320f8        6408     004320f8   @pthread_join
+00032100        6409     00432100   @printf
+00032108        6409     00432108   @GOMP_parallel
+     bss           -     00433000   pixels
+     bss           -     007b7000   lead_pad
+     bss           -     00837000   music
+     bss           -     013b3800   affinity
+     bss           -     013b3880   media_epoch
+     bss           -     013b3888   stress
+     bss           -     013b388c   duration
+     bss           -     013b3890   limit
+     bss           -     013b3894   threads
+     bss           -     013b3898   profile
+     bss           -     013b389c   elapsed
+     bss           -     013b38a0   deadline
+     bss           -     013b38a4   stress_arg
+     bss           -     013b38a8   mode
+     bss           -     013b38ac   headless
+     bss           -     013b38b0   mute
+     bss           -     013b38b4   hidden
+     bss           -     013b38b8   full
+     bss           -     013b38bc   smoke
+     bss           -     013b38c0   still
+     bss           -     013b38c4   audio_device
+     bss           -     013b38c8   smoke_count
+     bss           -     013b38cc   fixed
+     bss           -     013b38d0   notice
+     bss           -     013b38d4   locked
+     bss           -     013b38d8   play_ms
+     bss           -     013b38dc   from_ui
+     bss           -     013b38e0   header_sent
+     bss           -     013b3900   endptr
+     bss           -     013b3940   window
+     bss           -     013b3980   renderer
+     bss           -     013b39c0   texture
+     bss           -     013b3a00   event
+     bss           -     013b3a40   hw_identity
+     bss           -     013b3a80   epoch
+     bss           -     013b3ac0   stopped
+     bss           -     013b3b00   heartbeat
+     bss           -     013b3b40   monitor_id
+     bss           -     013b3b80   last_ops
+     bss           -     013b3bc0   last_ms
+     bss           -     013b3c00   report_ms
+     bss           -     013b3c40   temp
+     bss           -     013b3c80   peak
+     bss           -     013b3cc0   gflops
+     bss           -     013b3d00   reason
+     bss           -     013b3d40   created
+     bss           -     013b3d80   monitored
+     bss           -     013b3dc0   worker_ids
+     bss           -     013b3e80   counters
+     bss           -     013b4480   mus_bank
+     bss           -     01494480   mus_pad_l
+     bss           -     014b4480   mus_l
+     bss           -     01fb0c80   mus_pad_r
+     bss           -     01fd0c80   mus_r
+     bss           -     02acd480   hud_buffer
+     bss           -     02acd4c0   row
+     bss           -     02acd500   shot
+     bss           -     02acd504   sec
+     bss           -     02acd508   progress
+     bss           -     02acd50c   drift
+     bss           -     02acd510   up
+     bss           -     02acd514   spin
+     bss           -     02acd518   breeze
+     bss           -     02acd51c   rush
+     bss           -     02acd520   pulse
+     bss           -     02acd524   sun_y
+     bss           -     02acd528   blast
+     bss           -     02acd52c   sun_size
+     bss           -     02acd530   tilt
+     bss           -     02acd534   ecc
+     bss           -     02acd538   orbit
+     bss           -     02acd53c   lean_c
+     bss           -     02acd540   lean_s
+     bss           -     02acd544   rock_c
+     bss           -     02acd548   rock_s
+     bss           -     02acd54c   gaze
+     bss           -     02acd550   lid
+     bss           -     02acd554   pupil
+     bss           -     02acd558   yaw
+     bss           -     02acd55c   pitch
+     bss           -     02acd560   nod
+     bss           -     02acd564   mask_size
+     bss           -     02acd568   fade
